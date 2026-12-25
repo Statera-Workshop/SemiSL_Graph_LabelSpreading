@@ -19,6 +19,7 @@
 
 - Verdict: **fail** - not above the supervised-only reference
 - test top-1 (36 classes, R18 features): **0.6689** (reference: 0.6916)
+- Re-check with 10x training steps: **fail** - test top-1 (36 classes, R18 features) = 0.6689 (reference 0.6916)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
